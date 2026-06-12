@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+
+# Data
+*.db
+chroma_db/
+image_db/
+
+# VS Code
+.vscode/
+.history/
+
+# Node
+node_modules/
+dist/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache
+*.gguf
+models/
