@@ -1,0 +1,22 @@
+# LLM + Agent
+langchain-ollama
+langchain-core
+langchain-community
+langgraph
+
+# Stock Data
+yfinance
+pandas
+numpy
+
+# News
+gnews
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Utils
+requests
+python-dotenv
